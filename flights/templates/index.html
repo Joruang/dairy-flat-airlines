@@ -1,0 +1,24 @@
+{% load static %}
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <title>Dairy Flat Airlines</title>
+      <link rel="stylesheet" href="{% static 'main_style.css' %}" />
+   </head>
+   <body>
+      <nav>
+         <img src="{% static 'dairyflatairlines.png' %}" alt="Logo" />
+         <a href="{% url 'index' %}">Home Page</a>
+         <a href="{% url 'search_flight' %}">Book a Flight</a>
+         <a href="{% url 'cancel_booking' %}">Cancel Booking</a>
+      </nav>
+      <main class="welcome-container">
+         <h1>We Welcome You To</h1>
+         <h1>Dairy Flat Airlines</h1>
+         <div class="action-buttons">
+            <a href="{% url 'search_flight' %}" class="btn book">Book a Flight</a>
+            <a href="{% url 'cancel_booking' %}" class="btn cancel">Cancel Booking</a>
+         </div>
+      </main>
+   </body>
+</html>
